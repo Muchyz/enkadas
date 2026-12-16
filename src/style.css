@@ -208,3 +208,28 @@ footer strong { color: #fff; font-size: 1.2rem; }
   .hxtop { justify-content: flex-start; gap: 10px; }
   .hxbadge { flex: none; padding: 6px 16px; font-size: .8rem; }
 }
+.cta2 { position: relative; overflow: hidden; background: linear-gradient(160deg, #061a33, #0a2f6b 60%, #1260ff 140%); }
+.cblob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: .5; }
+.c1 { width: 300px; height: 300px; background: #27b5f5; top: -100px; right: -80px; }
+.c2 { width: 240px; height: 240px; background: #1260ff; bottom: -100px; left: -70px; }
+.cta2 .wrap { position: relative; padding: 64px 20px; }
+.cbox { max-width: 760px; margin: auto; padding: 36px 24px; text-align: center; color: #fff; border-radius: 28px; background: #ffffff14; border: 1px solid #ffffff33; backdrop-filter: blur(16px); box-shadow: 0 30px 70px #00000055; }
+.ceye { color: #7fd4ff; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .8rem; margin-bottom: 8px; }
+.cbox h2 { color: #fff; margin: 0 0 12px; }
+.cp { color: #dbe8ff; max-width: 520px; margin: 0 auto 24px; }
+.csteps { list-style: none; padding: 0; display: grid; gap: 10px; margin-bottom: 28px; text-align: left; }
+.csteps li { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; background: #ffffff14; }
+.csteps svg { color: #7fd4ff; }
+.cn { width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; display: grid; place-items: center; background: #fff; color: var(--blue); font: 800 .85rem 'Bricolage Grotesque'; }
+.cbtns { display: grid; gap: 12px; }
+.cb { display: flex; justify-content: center; align-items: center; gap: 10px; padding: 16px; border-radius: 14px; font-weight: 700; font-size: 1.05rem; transition: transform .2s; }
+.cb:hover { transform: translateY(-3px); }
+.cb.main { background: #fff; color: var(--blue); }
+.cb.wa { background: #25d366; color: #fff; box-shadow: 0 10px 28px #25d36666; }
+.ccall { display: inline-flex; align-items: center; gap: 8px; margin-top: 22px; color: #dbe8ff; font-weight: 600; }
+@media (min-width: 760px) {
+  .cbox { padding: 52px 48px; }
+  .csteps { grid-template-columns: repeat(3, 1fr); }
+  .csteps li { flex-direction: column; text-align: center; gap: 8px; }
+  .cbtns { grid-template-columns: 1fr 1fr; }
+}

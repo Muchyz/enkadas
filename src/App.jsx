@@ -1,3 +1,4 @@
+import Cta from './Cta.jsx'
 import Services from './Services.jsx'
 import Hero from './Hero.jsx'
 import Wa from './Wa.jsx'
@@ -52,16 +53,6 @@ function useRoute() {
   return route
 }
 
-const Cta = () => (
-  <section className="cta">
-    <div className="wrap">
-      <h2>Ready to start right?</h2>
-      <p>Send your site location, photos and the problem you want to solve.</p>
-      <a className="btn light" href="#/contact">Get in touch <ArrowRight size={18} /></a>
-      <a className="btn ghost" href={WA}><Wa size={18} /> WhatsApp</a>
-    </div>
-  </section>
-)
 
 function Home() {
   return (

@@ -1,3 +1,4 @@
+import Cta from './Cta.jsx'
 import { Drill, Gauge, Waves, Cylinder, Filter, Flame, Sun, Droplets, Sprout, Zap, Thermometer, Ruler, ClipboardCheck, Wrench, ArrowRight } from 'lucide-react'
 import Wa from './Wa.jsx'
 
@@ -88,14 +89,7 @@ export default function Services() {
         </ol>
       </section>
 
-      <section className="cta">
-        <div className="wrap">
-          <h2>Tell us what you need</h2>
-          <p>Send the site location, photos and the problem you want to solve.</p>
-          <a className="btn light" href="#/contact">Request a quote <ArrowRight size={18} /></a>
-          <a className="btn ghost" href={WA}><Wa size={18} /> WhatsApp</a>
-        </div>
-      </section>
+      <Cta />
     </>
   )
 }
