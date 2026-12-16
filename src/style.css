@@ -113,3 +113,7 @@ footer strong { color: #fff; font-size: 1.2rem; }
 .fb svg:not([fill]) { width: 22px; height: 22px; }
 .totop { width: 42px; height: 42px; right: 76px; bottom: 22px; }
 .floatwa { width: 52px; height: 52px; right: 16px; bottom: 18px; box-shadow: 0 0 0 5px #25d36633, 0 8px 20px #00000055; }
+.blogo { height: 44px; width: auto; display: block; }
+.flogo { padding: 10px 18px; }
+.flogo img { height: 52px; width: auto; display: block; }
+.blogo { height: 64px; margin: -10px 0; }

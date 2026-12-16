@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="foot">
       <div className="wrap">
         <div className="fbrand">
-          <span className="flogo"><Droplets size={26} /> Enkadas</span>
+          <span className="flogo"><img src="/logo.png" alt="Enkadas Enterprises" /></span>
           <p className="feyebrow">Water and solar solutions</p>
           <p className="fdesc">Borehole, solar and water systems for homes, farms, hotels and institutions, planned from Nairobi, Kenya.</p>
           <div className="finfo">

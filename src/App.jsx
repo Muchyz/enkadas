@@ -191,7 +191,7 @@ export default function App() {
     <>
       <header className="top">
         <div className="bar">
-          <a className="brand" href="#/"><span className="logo"><Droplets size={20} /></span> Enkadas</a>
+          <a className="brand" href="#/"><img className="blogo" src="/logo.png" alt="Enkadas Enterprises" /></a>
           <button className="burger" onClick={() => setOpen(!open)} aria-label="Menu">{open ? <X /> : <Menu />}</button>
           <nav className={open ? 'open' : ''}>{link('', 'Home')}{link('services', 'Services')}{link('contact', 'About and Contact')}</nav>
         </div>
