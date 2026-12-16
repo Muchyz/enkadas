@@ -202,3 +202,9 @@ footer strong { color: #fff; font-size: 1.2rem; }
 .hxdots button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 10px; background: #ffffff66; cursor: pointer; transition: width .3s; }
 .hxdots button.on { width: 28px; background: #fff; }
 @media (min-width: 860px) { .hxp { font-size: 1.2rem; } .hxmid { gap: 20px; } }
+.hxtop { flex-wrap: nowrap; justify-content: space-between; gap: 6px; }
+.hxbadge { flex: 1; text-align: center; white-space: nowrap; padding: 6px 4px; font-size: .68rem; }
+@media (min-width: 560px) {
+  .hxtop { justify-content: flex-start; gap: 10px; }
+  .hxbadge { flex: none; padding: 6px 16px; font-size: .8rem; }
+}
