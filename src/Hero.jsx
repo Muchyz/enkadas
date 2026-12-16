@@ -1,31 +1,38 @@
-import { Drill, Sun, MapPin, ArrowRight, Droplets, Zap } from 'lucide-react'
-import Wa from './Wa.jsx'
+import { useState, useEffect } from 'react'
+import { ArrowRight, Phone, Drill, Sun, Filter, Sprout } from 'lucide-react'
 
-const WA = 'https://wa.me/254797300209'
+const slides = ['/irrigation.jpg', '/approach.jpg', '/hotwater.jpg']
+const badges = ['Boreholes', 'Solar power', 'Water treatment']
+const cells = [[Drill, 'Boreholes'], [Sun, 'Solar'], [Filter, 'Treatment'], [Sprout, 'Irrigation']]
 
 export default function Hero() {
+  const [i, setI] = useState(0)
+  useEffect(() => {
+    const t = setInterval(() => setI(p => (p + 1) % slides.length), 5000)
+    return () => clearInterval(t)
+  }, [])
   return (
-    <section className="h2">
-      <span className="blob b1" /><span className="blob b2" />
-      <div className="h2in">
-        <div className="h2txt">
-          <span className="pill"><span className="dot" /> Boreholes, solar and water systems</span>
+    <section className="hx">
+      <div className="hxbg">
+        {slides.map((s, n) => <img key={s} src={s} alt="" className={n === i ? 'on' : ''} />)}
+        <div className="hxshade" />
+      </div>
+      <div className="hxin">
+        <div className="hxtop">{badges.map(b => <span key={b} className="hxbadge">✓ {b}</span>)}</div>
+        <div className="hxmid">
+          <div className="hxeye">Nairobi, Kenya</div>
           <h1>Water from the ground. <em>Power from the sun.</em></h1>
-          <p className="h2sub">Systems that are easy to run and easy to maintain, planned around how you use water and power.</p>
-          <div className="h2btns">
-            <a className="btn" href={WA}><Wa size={20} /> Chat on WhatsApp</a>
-            <a className="btn ghost" href="#/services">Our services <ArrowRight size={18} /></a>
+          <p className="hxp">Borehole, solar and water systems that are easy to run and easy to maintain.</p>
+          <div className="hxbtns">
+            <a className="hxb main" href="#/contact">Get a quote <ArrowRight size={16} /></a>
+            <a className="hxb" href="tel:+254797300209"><Phone size={16} /> Call now</a>
           </div>
-          <div className="facts">
-            <div><Drill size={20} /><b>Borehole to tap</b></div>
-            <div><Sun size={20} /><b>Solar powered</b></div>
-            <div><MapPin size={20} /><b>Based in Nairobi</b></div>
+          <div className="hxstats">
+            {cells.map(([I, l]) => <div key={l}><I size={18} /><b>{l}</b></div>)}
           </div>
         </div>
-        <div className="h2img">
-          <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1000&q=75" alt="Solar panels" />
-          <div className="glass g1"><span className="gi"><Droplets size={20} /></span><div><b>Clean water</b><small>Pumps, tanks, treatment</small></div></div>
-          <div className="glass g2"><span className="gi"><Zap size={20} /></span><div><b>Solar power</b><small>Panels and backup</small></div></div>
+        <div className="hxdots">
+          {slides.map((s, n) => <button key={s} className={n === i ? 'on' : ''} onClick={() => setI(n)} aria-label={`Photo ${n + 1}`} />)}
         </div>
       </div>
     </section>
