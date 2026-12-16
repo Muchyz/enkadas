@@ -82,7 +82,7 @@ function Home() {
 
       <section className="sky">
         <div className="wrap split">
-          <Img className="big" src="1600585154340-be6161a56a0c" alt="Modern home" />
+          <Img className="big" src="/approach.jpg" alt="Modern home" />
           <div>
             <p className="eyebrow">Our approach</p>
             <h2>Designed around how you use water and power</h2>
