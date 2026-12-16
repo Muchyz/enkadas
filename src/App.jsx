@@ -1,3 +1,4 @@
+import Services from './Services.jsx'
 import Hero from './Hero.jsx'
 import Wa from './Wa.jsx'
 import Footer from './Footer.jsx'
@@ -98,32 +99,6 @@ function Home() {
   )
 }
 
-function Services() {
-  return (
-    <>
-      <section className="phero"><div className="wrap"><p className="tag">Services</p><h1>Everything from borehole to tap</h1></div></section>
-      <section className="wrap">
-        <div className="cards three">
-          {services.map(([I, t, d]) => (
-            <div className="card pad" key={t}><Ic I={I} /><h3>{t}</h3><p>{d}</p></div>
-          ))}
-        </div>
-      </section>
-      <section className="sky">
-        <div className="wrap">
-          <p className="eyebrow">Process</p>
-          <h2>How we work</h2>
-          <div className="cards four">
-            {steps.map(([I, t, d], i) => (
-              <div className="card pad" key={t}><span className="num">{i + 1}</span><Ic I={I} /><h3>{t}</h3><p>{d}</p></div>
-            ))}
-          </div>
-        </div>
-      </section>
-      <Cta />
-    </>
-  )
-}
 
 function Contact() {
   const [f, setF] = useState({ name: '', place: '', need: '' })

@@ -146,3 +146,35 @@ footer strong { color: #fff; font-size: 1.2rem; }
   .h2in { grid-template-columns: 1.1fr .9fr; padding: 90px 20px 110px; }
   .h2img img { height: 460px; }
 }
+.sh { color: #fff; background: linear-gradient(110deg, #061a33f2 28%, #1260ff88), url('/irrigation.jpg') center/cover, var(--navy); }
+.sh .wrap { padding: 90px 20px 76px; }
+.sh h1 { color: #fff; max-width: 15ch; margin: 10px 0 14px; }
+.shsub { font-size: 1.15rem; max-width: 520px; color: #d3e3ff; }
+.crumbs { font-weight: 600; opacity: .8; }
+.jump { display: flex; gap: 10px; overflow-x: auto; padding: 16px 20px; background: #fff; border-bottom: 1px solid var(--line); }
+.jump button { white-space: nowrap; padding: 10px 18px; border-radius: 30px; border: 1px solid var(--line); background: var(--sky); color: var(--navy); font: 600 .95rem Figtree, sans-serif; cursor: pointer; }
+.jump button:hover { background: var(--blue); color: #fff; }
+.grp { scroll-margin-top: 70px; }
+.grp.alt { background: var(--sky); }
+.gsplit { display: grid; gap: 36px; align-items: center; }
+.gmedia { position: relative; }
+.gmedia img, .panel { width: 100%; height: 320px; object-fit: cover; display: block; border-radius: 28px; box-shadow: 0 30px 60px #0a254033; }
+.panel { display: grid; place-items: center; color: #ffffffcc; background: radial-gradient(circle at 80% 10%, #27b5f5aa, transparent 55%), linear-gradient(135deg, var(--navy), var(--blue)); }
+.gnum { position: absolute; top: 16px; left: 16px; padding: 6px 16px; border-radius: 20px; background: #fff; color: var(--blue); font: 800 1rem 'Bricolage Grotesque'; }
+.gintro { font-size: 1.1rem; margin-bottom: 22px; }
+.gitems { list-style: none; padding: 0; display: grid; gap: 14px; }
+.gitems li { display: flex; gap: 16px; padding: 18px; background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 8px 24px #0a254010; transition: transform .2s, box-shadow .2s; }
+.gitems li:hover { transform: translateX(6px); box-shadow: 0 14px 34px #1260ff22; }
+.gitems h3 { margin: 0 0 4px; }
+.gitems p { margin: 0; font-size: .97rem; color: #3d5470; }
+.ic.sm { width: 46px; height: 46px; border-radius: 14px; }
+.tl { list-style: none; padding: 0; margin-top: 30px; max-width: 720px; }
+.tl li { position: relative; display: flex; gap: 20px; padding-bottom: 30px; }
+.tl li:not(:last-child)::before { content: ''; position: absolute; left: 23px; top: 50px; bottom: 0; width: 2px; background: var(--line); }
+.tln { z-index: 1; flex-shrink: 0; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 2px solid var(--blue); color: var(--blue); font: 800 1.1rem 'Bricolage Grotesque'; }
+.tl h3 { margin: 6px 0 4px; }
+@media (min-width: 860px) {
+  .gsplit { grid-template-columns: 1fr 1fr; gap: 60px; }
+  .grp.alt .gmedia { order: 2; }
+  .gmedia img, .panel { height: 460px; }
+}
