@@ -1,3 +1,4 @@
+import Hero from './Hero.jsx'
 import Wa from './Wa.jsx'
 import Footer from './Footer.jsx'
 import { useState, useEffect } from 'react'
@@ -25,8 +26,8 @@ const steps = [
   [Wrench, 'Check it in use', 'Handover tests, recorded settings and a walk-through for the operator.'],
 ]
 const pillars = [
-  [Drill, 'Water supply and irrigation', 'Boreholes, pumps, pipework, tanks and irrigation, from source to tap.', '1500382017468-9049fed747ef'],
-  [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '1497435334941-8c899ee9e8e9'],
+  [Drill, 'Water supply and irrigation', 'Boreholes, pumps, pipework, tanks and irrigation, from source to tap.', '/irrigation.jpg'],
+  [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '/hotwater.jpg'],
   [Waves, 'Leisure and wellness', 'Pools, fountains, steam rooms and saunas planned around the space.', '1575429198097-0414ec08e8cd'],
 ]
 
@@ -36,7 +37,7 @@ function Img({ src, alt, className }) {
   const [bad, setBad] = useState(false)
   return bad
     ? <div className={`${className} ph`} />
-    : <img className={className} src={U(src)} alt={alt} loading="lazy" onError={() => setBad(true)} />
+    : <img className={className} src={src.startsWith('/') ? src : U(src)} alt={alt} loading="lazy" onError={() => setBad(true)} />
 }
 
 function useRoute() {
@@ -64,22 +65,7 @@ const Cta = () => (
 function Home() {
   return (
     <>
-      <section className="hero">
-        <div className="wrap up">
-          <p className="tag"><MapPin size={16} /> Nairobi, Kenya</p>
-          <h1>Water from the ground. Power from the sun.</h1>
-          <p className="sub">Borehole, solar and water systems that are easy to run and easy to maintain.</p>
-          <a className="btn" href={WA}><Wa size={20} /> Chat on WhatsApp</a>
-          <a className="btn ghost" href="#/services">Our services <ArrowRight size={18} /></a>
-          <div className="chips">
-            <span className="chip"><Drill size={16} /> Boreholes</span>
-            <span className="chip"><Sun size={16} /> Solar</span>
-            <span className="chip"><Filter size={16} /> Treatment</span>
-            <span className="chip"><Sprout size={16} /> Irrigation</span>
-          </div>
-        </div>
-        <svg className="wave" viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40C240 90 480 0 720 40S1200 10 1440 40V80H0Z" fill="#fff" /></svg>
-      </section>
+      <Hero />
 
       <section className="wrap">
         <p className="eyebrow">What we do</p>
