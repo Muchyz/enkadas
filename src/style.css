@@ -233,3 +233,26 @@ footer strong { color: #fff; font-size: 1.2rem; }
   .csteps li { flex-direction: column; text-align: center; gap: 8px; }
   .cbtns { grid-template-columns: 1fr 1fr; }
 }
+.serve { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 26px; padding: 18px 20px; background: var(--sky); color: var(--navy); font-weight: 600; }
+.serve span { display: inline-flex; align-items: center; gap: 8px; }
+.serve svg { color: var(--blue); }
+.sel { margin-top: 18px; padding: 16px 18px; background: #fff; border-left: 4px solid var(--blue); border-radius: 12px; font-size: .95rem; box-shadow: 0 8px 24px #0a254010; }
+.sel b { display: block; margin-bottom: 4px; color: var(--blue); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; }
+.card .ic { margin-bottom: 10px; }
+.wwd { display: grid; gap: 20px; }
+.wcard { display: block; position: relative; }
+.wnum { position: absolute; top: 18px; right: 22px; font: 800 2.4rem 'Bricolage Grotesque'; color: var(--sky); }
+.wcard .ic { margin-bottom: 12px; }
+.wmore { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; color: var(--blue); font-weight: 700; }
+@media (min-width: 640px) { .wwd { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 960px) { .wwd { grid-template-columns: repeat(3, 1fr); } }
+.wcard2 { display: block; background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden; box-shadow: 0 14px 40px #0a254012; transition: transform .25s, box-shadow .25s; }
+.wcard2:hover { transform: translateY(-8px); box-shadow: 0 24px 50px #1260ff26; }
+.wmedia { position: relative; height: 190px; overflow: hidden; }
+.wimg { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+.wcard2:hover .wimg { transform: scale(1.08); }
+.wph { height: 100%; display: grid; place-items: center; color: #ffffffcc; background: radial-gradient(circle at 80% 10%, #27b5f5aa, transparent 55%), linear-gradient(135deg, var(--navy), var(--blue)); }
+.wnum2 { position: absolute; top: 14px; left: 14px; padding: 4px 14px; border-radius: 20px; background: #fff; color: var(--blue); font: 800 .95rem 'Bricolage Grotesque'; }
+.wbody { position: relative; padding: 38px 24px 24px; }
+.wic { position: absolute; top: -28px; left: 24px; width: 56px; height: 56px; border: 4px solid #fff; border-radius: 50%; }
+.wbody p { margin-bottom: 8px; }

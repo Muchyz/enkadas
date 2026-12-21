@@ -1,3 +1,4 @@
+import WhatWeDo from './WhatWeDo.jsx'
 import Cta from './Cta.jsx'
 import Services from './Services.jsx'
 import Hero from './Hero.jsx'
@@ -30,7 +31,7 @@ const steps = [
 const pillars = [
   [Drill, 'Water supply and irrigation', 'Boreholes, pumps, pipework, tanks and irrigation, from source to tap.', '/irrigation.jpg'],
   [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '/hotwater.jpg'],
-  [Waves, 'Leisure and wellness', 'Pools, fountains, steam rooms and saunas planned around the space.', '1575429198097-0414ec08e8cd'],
+  [Waves, 'Fountains, steam and sauna', 'Pools, fountains, steam rooms and saunas, with access left for servicing.', '1575429198097-0414ec08e8cd'],
 ]
 
 const Ic = ({ I, s = 26 }) => <span className="ic"><I size={s} /></span>
@@ -59,18 +60,7 @@ function Home() {
     <>
       <Hero />
 
-      <section className="wrap">
-        <p className="eyebrow">What we do</p>
-        <h2>Water, energy and leisure under one roof</h2>
-        <div className="cards">
-          {pillars.map(([I, t, d, img]) => (
-            <div className="card" key={t}>
-              <Img className="cimg" src={img} alt={t} />
-              <div className="body"><Ic I={I} /><h3>{t}</h3><p>{d}</p></div>
-            </div>
-          ))}
-        </div>
-      </section>
+      <WhatWeDo />
 
       <section className="sky">
         <div className="wrap split">
@@ -99,11 +89,11 @@ function Contact() {
     <>
       <section className="phero"><div className="wrap"><p className="tag">About and Contact</p><h1>Let us plan it with you</h1></div></section>
       <section className="wrap">
-        <p className="lead">Enkadas Enterprises Ltd brings water, energy and leisure systems together for homes, farms, hotels and institutions. We plan installations around how a property uses water and power, including what its operators will need to maintain.</p>
+        <p className="lead">Water and power are connected decisions. We look at the source, the point of use and the hours in between.</p>
         <div className="cards">
-          <div className="card pad"><Ic I={Target} /><h3>Mission</h3><p>Make water and energy systems easier to specify, operate and maintain.</p></div>
-          <div className="card pad"><Ic I={Eye} /><h3>Vision</h3><p>Homes, farms and shared facilities that meet daily needs without wasting water or power.</p></div>
-          <div className="card pad"><Ic I={ShieldCheck} /><h3>Values</h3><p>Measure before sizing. Explain the choices and running costs. Leave equipment accessible.</p></div>
+          <div className="card pad"><Ic I={Target} /><h3>Who we serve</h3><p>Homes and estates, working farms, hotels and institutions need different flows, reserves and operating hours.</p></div>
+          <div className="card pad"><Ic I={Eye} /><h3>What we provide</h3><p>Boreholes, pumps and pipework move water. Tanks and treatment keep it ready for use. Solar power and water heating support daily demand.</p></div>
+          <div className="card pad"><Ic I={ShieldCheck} /><h3>What guides the choice</h3><p>Measure demand before sizing. Explain running costs. Leave room for the people who will operate and maintain the equipment.</p></div>
         </div>
       </section>
       <section className="sky">
@@ -117,7 +107,7 @@ function Contact() {
             <div className="row"><Ic I={Facebook} s={22} /> Enkadas Enterprises Ltd</div>
             <h3 className="mt">What to send with an enquiry</h3>
             <ul className="ticks">
-              {['Site location', 'A sketch or photos', 'The problem you want to solve', 'Any water or electricity readings'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
+              {['Site location', 'A sketch or photos', 'What you want the system to do', 'Flow and lift, peak hot-water time, or solar loads and hours'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
             </ul>
           </div>
           <div className="formbox">

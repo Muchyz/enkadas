@@ -1,44 +1,56 @@
+import { Drill, Gauge, Waves, Cylinder, Filter, Flame, Sun, Droplets, Sprout, Thermometer, Wrench, Ruler, Banknote, Users, Home, Tractor, Hotel, ArrowRight } from 'lucide-react'
 import Cta from './Cta.jsx'
-import { Drill, Gauge, Waves, Cylinder, Filter, Flame, Sun, Droplets, Sprout, Zap, Thermometer, Ruler, ClipboardCheck, Wrench, ArrowRight } from 'lucide-react'
-import Wa from './Wa.jsx'
-
-const WA = 'https://wa.me/254797300209'
 
 const groups = [
-  { id: 'water', n: '01', eyebrow: 'Water', title: 'Water supply and irrigation', img: '/irrigation.jpg', big: Drill,
-    intro: 'From the borehole to the point of use, with every part sized to your demand.',
+  { id: 'water', n: '01', title: 'Water supply', big: Drill,
+    intro: 'From source to outlet, match pump flow and pressure to the water available and the height it must travel.',
     items: [
-      [Drill, 'Borehole systems', 'Hydrogeological surveys, drilling and test pumping, plus equipping or reviving existing boreholes.'],
-      [Gauge, 'Pumps and pressure boosting', 'Booster, transfer, irrigation and drainage pumps chosen for flow and operating pressure.'],
-      [Waves, 'HDPE pipework', 'Pressure pipes, drainage pipes and fittings for new lines, extensions and repairs.'],
-      [Sprout, 'Irrigation', 'Pop-up sprinklers, overhead sprinklers and drip lines for lawns, landscapes and farms.'],
-    ] },
-  { id: 'storage', n: '02', eyebrow: 'Storage', title: 'Storage and treatment', big: Cylinder,
-    intro: 'Keep a reserve for peak demand and improve the water you use.',
+      [Gauge, 'Water pumps', 'Transfer pumps fill storage tanks. Booster sets maintain pressure when several outlets run together. For drainage or wastewater, choose a pump suited to the liquid.'],
+      [Drill, 'Borehole systems', 'Use a pumping test to establish the source yield. Match the pump, delivery pipe and controls to the lift, demand and available grid or solar power.'],
+    ],
+    sel: ['Selection basis', 'Confirm tested yield, pumping water level, delivery elevation, daily demand and pressure at the outlet.'] },
+  { id: 'pipes', n: '02', title: 'Pipework and connections', big: Waves,
+    intro: 'Choose pipes and joints for the duty: a pressurised supply main or a gravity drain.',
     items: [
-      [Cylinder, 'Tanks and water towers', 'Polyethylene, GRP and steel storage, at ground level or raised for gravity supply.'],
-      [Filter, 'Water treatment', 'Under-sink RO, inline filters, and central or commercial RO systems guided by a water analysis.'],
-    ] },
-  { id: 'solar', n: '03', eyebrow: 'Energy', title: 'Hot water and solar power', img: '/hotwater.jpg', big: Sun,
-    intro: 'Match generation and storage to the times your property needs energy.',
+      [Waves, 'Pressure and drainage pipes', 'HDPE pressure pipe distributes clean water. Double-wall corrugated (DWC) and spiral-wound pipes carry stormwater or wastewater under gravity.'],
+      [Wrench, 'Fittings and accessories', 'Compression and butt-fusion fittings join compatible HDPE pipe. Bends, tees, reducers, flanges and DWC couplers connect equipment, branches and changes in size.'],
+    ],
+    sel: ['Selection basis', 'Check pipe material and diameter, flow, pressure or gradient, burial conditions and joint compatibility.'] },
+  { id: 'storage', n: '03', title: 'Storage and treatment', big: Cylinder,
+    intro: 'Storage covers gaps in supply. Treatment addresses what the water contains and how it will be used.',
     items: [
-      [Flame, 'Solar water heating', 'Flat-plate solar heaters and heat pumps for homes, hotels and institutions.'],
-      [Sun, 'Solar power', 'Solar panels and inverters for household, business and farm loads.'],
-      [Zap, 'Backup and solar pumping', 'Lithium batteries for outages, and solar pumping that fills tanks in daylight.'],
-    ] },
-  { id: 'leisure', n: '04', eyebrow: 'Leisure', title: 'Leisure and wellness', big: Waves,
-    intro: 'Planned around the space they serve, with access left for upkeep.',
+      [Cylinder, 'Water storage and towers', 'Polyethylene, GRP and steel tanks provide a reserve. Elevation can supply gravity pressure; ground-level storage can feed a pump. Allow access for cleaning and isolation.'],
+      [Filter, 'Water treatment', 'Point-of-use filters and under-sink reverse osmosis treat drinking water at the tap. Inline filtration or commercial RO can serve larger properties and process users.'],
+    ],
+    sel: ['Selection basis', 'Confirm usable reserve, refill rate and required pressure. Use a water analysis to choose treatment stages.'] },
+  { id: 'solar', n: '04', title: 'Hot water and solar power', img: '/hotwater.jpg', big: Sun,
+    intro: 'Size hot-water storage for the busiest draw and solar power for the electrical loads that need to run.',
     items: [
-      [Waves, 'Pools and water features', 'Circulation, filtration, disinfection and heating for pools, fountains and cascades.'],
-      [Thermometer, 'Steam rooms and saunas', 'Construction and equipping for homes, hotels, spas and health clubs.'],
-    ] },
+      [Flame, 'Solar water heating and heat pumps', 'Flat-plate collectors heat an insulated tank. An all-in-one heat pump heats and stores water in one cabinet. Check peak demand, recovery time and airflow.'],
+      [Sun, 'Solar power and backup', 'PV panels and an inverter serve daytime loads. Batteries can supply selected appliances after sunset or during an outage. Solar pumps can fill tanks for later use.'],
+    ],
+    sel: ['Hot-water return line', 'An SR609 controller runs the circulation pump that returns water from the far end of the hot-water line to the tank. Insulate the return pipe to limit heat loss.'] },
+  { id: 'features', n: '05', title: 'Fountains, steam and sauna', big: Thermometer,
+    intro: 'Water movement, humid heat and dry heat each call for different equipment and finishes.',
+    items: [
+      [Waves, 'Swimming pools and fountains', 'Pool circulation, filtration and disinfection depend on volume and use. In fountains, pump flow, pressure and nozzles shape the jets, cascades or water walls.'],
+      [Thermometer, 'Steam rooms and saunas', 'Steam rooms use a generator, waterproof finishes and drainage. Saunas use a heater, insulated timber lining, benches and ventilation. Both need access for servicing.'],
+    ],
+    sel: ['Selection basis', 'For water features, confirm the effect and pipe run. For heated rooms, confirm dimensions, finishes and hours of use.'] },
+  { id: 'irrigation', n: '06', title: 'Irrigation', img: '/irrigation.jpg', big: Sprout,
+    intro: 'Deliver water where the landscape or crop needs it, at a rate the available supply can sustain.',
+    items: [
+      [Droplets, 'Pop-up sprinklers', 'Retractable spray heads and rotors water lawns. Set the arc and spacing to avoid spraying paths.'],
+      [Sprout, 'Overhead sprinklers', 'Impact or rotary heads suit open plots. Match nozzle and spacing to pressure and wind exposure.'],
+      [Waves, 'Drip irrigation', 'Filtered drip lines and emitters deliver water near the roots. Allow for flushing and operate drip separately from spray zones.'],
+    ],
+    sel: ['Selection basis', 'Confirm irrigated area, planting, supply flow and pressure, and hours available for watering.'] },
 ]
 
-const steps = [
-  [Ruler, 'Understand the demand', 'Tell us what must work and when, such as borehole yield or the morning hot water peak.'],
-  [Gauge, 'Size the system', 'We compare equipment against the measured need before recommending anything.'],
-  [ClipboardCheck, 'Agree the installation', 'Pipe routes, power, controls and access are confirmed before work starts.'],
-  [Wrench, 'Check it in use', 'Handover tests, recorded settings and a walk-through for the operator.'],
+const guide = [
+  [Ruler, 'Measure demand before sizing', 'We look at the source, the point of use and the hours in between.'],
+  [Banknote, 'Explain running costs', 'You see what each option costs to run, not just to buy.'],
+  [Users, 'Leave room for operators', 'Equipment stays accessible for the people who will operate and maintain it.'],
 ]
 
 const jump = id => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
@@ -49,15 +61,18 @@ export default function Services() {
       <section className="sh">
         <div className="wrap">
           <p className="crumbs">Home / Services</p>
-          <h1>Everything from borehole to tap</h1>
-          <p className="shsub">Water, solar and leisure systems, planned around how your property uses them.</p>
+          <h1>Water and power, planned together</h1>
+          <p className="shsub">Water and power are connected decisions. We look at the source, the point of use and the hours in between.</p>
         </div>
       </section>
-
+      <div className="serve">
+        <span><Home size={18} /> Homes and estates</span>
+        <span><Tractor size={18} /> Working farms</span>
+        <span><Hotel size={18} /> Hotels and institutions</span>
+      </div>
       <div className="jump">
         {groups.map(g => <button key={g.id} onClick={() => jump(g.id)}>{g.title}</button>)}
       </div>
-
       {groups.map((g, i) => (
         <section key={g.id} id={g.id} className={`grp ${i % 2 ? 'alt' : ''}`}>
           <div className="wrap gsplit">
@@ -66,7 +81,6 @@ export default function Services() {
               <span className="gnum">{g.n}</span>
             </div>
             <div>
-              <p className="eyebrow">{g.eyebrow}</p>
               <h2>{g.title}</h2>
               <p className="gintro">{g.intro}</p>
               <ul className="gitems">
@@ -74,21 +88,20 @@ export default function Services() {
                   <li key={t}><span className="ic sm"><I size={22} /></span><div><h3>{t}</h3><p>{d}</p></div></li>
                 ))}
               </ul>
+              <div className="sel"><b>{g.sel[0]}</b>{g.sel[1]}</div>
             </div>
           </div>
         </section>
       ))}
-
       <section className="wrap">
-        <p className="eyebrow">Process</p>
-        <h2>How we work</h2>
-        <ol className="tl">
-          {steps.map(([I, t, d], i) => (
-            <li key={t}><span className="tln">{i + 1}</span><div><h3>{t}</h3><p>{d}</p></div></li>
+        <p className="eyebrow">Our approach</p>
+        <h2>What guides the choice</h2>
+        <div className="cards">
+          {guide.map(([I, t, d]) => (
+            <div className="card pad" key={t}><span className="ic"><I size={26} /></span><h3>{t}</h3><p>{d}</p></div>
           ))}
-        </ol>
+        </div>
       </section>
-
       <Cta />
     </>
   )
