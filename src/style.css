@@ -275,3 +275,11 @@ footer strong { color: #fff; font-size: 1.2rem; }
   .pcards { grid-template-columns: 1fr 1fr; gap: 28px; }
   .irr { grid-template-columns: 1.1fr .9fr; gap: 40px; }
 }
+.hxbg img { transform: none !important; transition: opacity 1.2s ease-in-out; }
+@media (max-width: 859px) {
+  .hx { height: auto; min-height: 0; }
+  .hxbg { position: relative; height: auto; aspect-ratio: 16 / 10; }
+  .hxshade { background: linear-gradient(to top, #0a2540 0%, #0a254066 45%, transparent 100%); }
+  .hxin { height: auto; padding-top: 6px; }
+  .hxmid { padding: 14px 0 6px; }
+}

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import { ArrowRight, Phone, Drill, Sun, Filter, Sprout } from 'lucide-react'
 
-const slides = ['/irrigation.jpg', '/approach.jpg', '/hotwater.jpg']
+const slides = ['/photos/borehole.jpg', '/photos/heater.jpg', '/photos/pool.jpg']
 const badges = ['Boreholes', 'Solar power', 'Water treatment']
 const cells = [[Drill, 'Boreholes'], [Sun, 'Solar'], [Filter, 'Treatment'], [Sprout, 'Irrigation']]
 
