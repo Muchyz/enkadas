@@ -96,7 +96,6 @@ export default function Services() {
       {groups.map((g, i) => (
         <section key={g.id} id={g.id} className={`grp ${i % 2 ? 'alt' : ''}`}>
           <div className="wrap">
-            <span className="gnum2">{g.n}</span>
             <h2>{g.title}</h2>
             <p className="gintro">{g.intro}</p>
             {g.id === 'irrigation' ? (

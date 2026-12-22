@@ -31,7 +31,6 @@ export default function WhatWeDo() {
           <a className="wcard2" href={`#/services/${ids[n]}`} key={t}>
             <div className="wmedia">
               <Photo src={src} I={I} />
-              <span className="wnum2">{String(n + 1).padStart(2, '0')}</span>
             </div>
             <div className="wbody">
               <span className="ic wic"><I size={24} /></span>
