@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react'
-import { ArrowRight, Phone, Drill, Sun, Filter, Sprout } from 'lucide-react'
+import { ArrowRight, Phone, Drill, Sun, Filter, Sprout, Waves, Thermometer, Cylinder } from 'lucide-react'
 
 const slides = ['/photos/borehole.jpg', '/photos/heater.jpg', '/photos/pool.jpg']
 const badges = ['Boreholes', 'Solar power', 'Water treatment']
-const cells = [[Drill, 'Boreholes'], [Sun, 'Solar'], [Filter, 'Treatment'], [Sprout, 'Irrigation']]
+const cells = [[Drill, 'Water supply'], [Waves, 'Pipework & connections'], [Cylinder, 'Storage & treatment'], [Sun, 'Hot water & solar power'], [Thermometer, 'Fountains, steam and sauna'], [Sprout, 'Irrigation']]
 
 export default function Hero() {
   const [i, setI] = useState(0)
