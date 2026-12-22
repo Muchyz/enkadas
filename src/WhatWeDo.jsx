@@ -3,6 +3,8 @@ import { Drill, Waves, Cylinder, Sun, Thermometer, Sprout, ArrowRight } from 'lu
 
 const pool = '/photos/pool.jpg'
 
+const ids = ['water', 'pipes', 'storage', 'solar', 'features', 'irrigation']
+
 const items = [
   [Drill, 'Water supply', 'From source to outlet, match pump flow and pressure to the water available and the height it must travel.', '/photos/borehole.jpg'],
   [Waves, 'Pipework & connections', 'Choose pipes and joints for the duty: a pressurised supply main or a gravity drain.', '/photos/pipes.jpg'],
@@ -26,7 +28,7 @@ export default function WhatWeDo() {
       <h2>Our capabilities</h2>
       <div className="wwd">
         {items.map(([I, t, d, src], n) => (
-          <a className="wcard2" href="#/services" key={t}>
+          <a className="wcard2" href={`#/services/${ids[n]}`} key={t}>
             <div className="wmedia">
               <Photo src={src} I={I} />
               <span className="wnum2">{String(n + 1).padStart(2, '0')}</span>

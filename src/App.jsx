@@ -44,12 +44,18 @@ function Img({ src, alt, className }) {
 }
 
 function useRoute() {
-  const get = () => location.hash.replace('#/', '').replace('#', '')
-  const [route, setRoute] = useState(get())
+  const parse = () => location.hash.replace(/^#\/?/, '').split('/')
+  const [route, setRoute] = useState(parse()[0])
   useEffect(() => {
-    const on = () => { setRoute(get()); window.scrollTo(0, 0) }
-    window.addEventListener('hashchange', on)
-    return () => window.removeEventListener('hashchange', on)
+    const go = () => {
+      const [page, sec] = parse()
+      setRoute(page)
+      if (sec) setTimeout(() => document.getElementById(sec)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 200)
+      else window.scrollTo(0, 0)
+    }
+    window.addEventListener('hashchange', go)
+    go()
+    return () => window.removeEventListener('hashchange', go)
   }, [])
   return route
 }

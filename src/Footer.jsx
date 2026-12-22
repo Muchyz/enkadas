@@ -28,12 +28,12 @@ export default function Footer() {
           </div>
           <div>
             <h4>Services</h4>
-            <L to="#/services">Water supply</L>
-            <L to="#/services">Pipework & connections</L>
-            <L to="#/services">Storage & treatment</L>
-            <L to="#/services">Hot water & solar power</L>
-            <L to="#/services">Fountains, steam and sauna</L>
-            <L to="#/services">Irrigation</L>
+            <L to="#/services/water">Water supply</L>
+            <L to="#/services/pipes">Pipework & connections</L>
+            <L to="#/services/storage">Storage & treatment</L>
+            <L to="#/services/solar">Hot water & solar power</L>
+            <L to="#/services/features">Fountains, steam and sauna</L>
+            <L to="#/services/irrigation">Irrigation</L>
           </div>
           <div>
             <h4>Support</h4>
