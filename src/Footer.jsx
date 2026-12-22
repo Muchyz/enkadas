@@ -10,8 +10,8 @@ export default function Footer() {
       <div className="wrap">
         <div className="fbrand">
           <span className="flogo"><img src="/logo.png" alt="Enkadas Enterprises" /></span>
-          <p className="feyebrow">Water and solar solutions</p>
-          <p className="fdesc">Borehole, solar and water systems for homes, farms, hotels and institutions, planned from Nairobi, Kenya.</p>
+          <p className="feyebrow">Green Energy. Smart Solutions. Every Drop Matters.</p>
+          <p className="fdesc">Innovation through technology - renewable energy and water solutions.</p>
           <div className="finfo">
             <p><MapPin size={18} /> P.O. Box 18920-00500, Nairobi</p>
             <p><Phone size={18} /> 0797 300 209</p>
@@ -28,9 +28,11 @@ export default function Footer() {
           </div>
           <div>
             <h4>Services</h4>
-            <L to="#/services">Borehole systems</L>
-            <L to="#/services">Solar power</L>
-            <L to="#/services">Water treatment</L>
+            <L to="#/services">Water supply</L>
+            <L to="#/services">Pipework & connections</L>
+            <L to="#/services">Storage & treatment</L>
+            <L to="#/services">Hot water & solar power</L>
+            <L to="#/services">Fountains, steam and sauna</L>
             <L to="#/services">Irrigation</L>
           </div>
           <div>

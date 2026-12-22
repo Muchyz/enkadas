@@ -20,9 +20,9 @@ export default function Hero() {
       <div className="hxin">
         <div className="hxtop">{badges.map(b => <span key={b} className="hxbadge">✓ {b}</span>)}</div>
         <div className="hxmid">
-          <div className="hxeye">Nairobi, Kenya</div>
-          <h1>Water from the ground. <em>Power from the sun.</em></h1>
-          <p className="hxp">Borehole, solar and water systems that are easy to run and easy to maintain.</p>
+          <div className="hxeye">Renewable energy and water solutions</div>
+          <h1>Start Right, <em>Get it Right.</em></h1>
+          <p className="hxp">Water and power are connected decisions. We look at the source, the point of use and the hours in between.</p>
           <div className="hxbtns">
             <a className="hxb main" href="#/contact">Get a quote <ArrowRight size={16} /></a>
             <a className="hxb" href="tel:+254797300209"><Phone size={16} /> Call now</a>

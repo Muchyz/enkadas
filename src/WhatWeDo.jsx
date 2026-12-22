@@ -4,12 +4,12 @@ import { Drill, Waves, Cylinder, Sun, Thermometer, Sprout, ArrowRight } from 'lu
 const pool = '/photos/pool.jpg'
 
 const items = [
-  [Drill, 'Water supply', 'Pumps and borehole systems matched to the water available and the height it must travel.', '/photos/borehole.jpg'],
-  [Waves, 'Pipework and connections', 'HDPE pressure pipe, drainage pipe and fittings chosen for the duty.', '/photos/pipes.jpg'],
-  [Cylinder, 'Storage and treatment', 'Tanks, water towers, filters and reverse osmosis for the water you use.', '/photos/tanks.jpg'],
-  [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '/photos/heater.jpg'],
-  [Thermometer, 'Fountains, steam and sauna', 'Pools, fountains, steam rooms and saunas, with access left for servicing.', pool],
-  [Sprout, 'Irrigation', 'Pop-up sprinklers, overhead sprinklers and drip lines for lawns and farms.', '/photos/sprinkler.jpg'],
+  [Drill, 'Water supply', 'From source to outlet, match pump flow and pressure to the water available and the height it must travel.', '/photos/borehole.jpg'],
+  [Waves, 'Pipework & connections', 'Choose pipes and joints for the duty: a pressurised supply main or a gravity drain.', '/photos/pipes.jpg'],
+  [Cylinder, 'Storage & treatment', 'Storage covers gaps in supply. Treatment addresses what the water contains and how it will be used.', '/photos/tanks.jpg'],
+  [Sun, 'Hot water & solar power', 'Size hot-water storage for the busiest draw and solar power for the electrical loads that need to run.', '/photos/heater.jpg'],
+  [Thermometer, 'Fountains, steam and sauna', 'Water movement, humid heat and dry heat each call for different equipment and finishes.', '/photos/pool.jpg'],
+  [Sprout, 'Irrigation', 'Deliver water where the landscape or crop needs it, at a rate the available supply can sustain.', '/photos/sprinkler.jpg'],
 ]
 
 function Photo({ src, I }) {
@@ -23,7 +23,7 @@ export default function WhatWeDo() {
   return (
     <section className="wrap">
       <p className="eyebrow">What we do</p>
-      <h2>Water and power, planned together</h2>
+      <h2>Our capabilities</h2>
       <div className="wwd">
         {items.map(([I, t, d, src], n) => (
           <a className="wcard2" href="#/services" key={t}>

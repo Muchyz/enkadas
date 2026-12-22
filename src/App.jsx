@@ -66,12 +66,12 @@ function Home() {
         <div className="wrap split">
           <Img className="big" src="/approach.jpg" alt="Modern home" />
           <div>
-            <p className="eyebrow">Our approach</p>
-            <h2>Designed around how you use water and power</h2>
+            <p className="eyebrow">What guides the choice</p>
+            <h2>Water and power are connected decisions</h2>
             <ul className="ticks">
-              {['Measure before sizing', 'Clear choices and running costs', 'Equipment left accessible for upkeep'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
+              {['Measure demand before sizing', 'Explain running costs', 'Leave room for the people who will operate and maintain the equipment'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
             </ul>
-            <a className="btn" href="#/services">See how we work <ArrowRight size={18} /></a>
+            <a className="btn" href="#/services">See our capabilities <ArrowRight size={18} /></a>
           </div>
         </div>
       </section>
@@ -87,7 +87,7 @@ function Contact() {
   const send = () => window.open(`${WA}?text=${encodeURIComponent(`Hello Enkadas, I am ${f.name}. Location: ${f.place}. I need: ${f.need}`)}`, '_blank')
   return (
     <>
-      <section className="phero"><div className="wrap"><p className="tag">About and Contact</p><h1>Let us plan it with you</h1></div></section>
+      <section className="phero"><div className="wrap"><p className="tag">About and Contact</p><h1>Contacts &amp; enquiries</h1></div></section>
       <section className="wrap">
         <p className="lead">Water and power are connected decisions. We look at the source, the point of use and the hours in between.</p>
         <div className="cards">
@@ -105,9 +105,9 @@ function Contact() {
             <div className="row"><Ic I={MapPin} s={22} /> P.O. Box 18920-00500, Nairobi</div>
             <a className="row" href="https://instagram.com/enkadas"><Ic I={Instagram} s={22} /> @enkadas</a>
             <div className="row"><Ic I={Facebook} s={22} /> Enkadas Enterprises Ltd</div>
-            <h3 className="mt">What to send with an enquiry</h3>
+            <h3 className="mt">Request a quotation</h3>
             <ul className="ticks">
-              {['Site location', 'A sketch or photos', 'What you want the system to do', 'Flow and lift, peak hot-water time, or solar loads and hours'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
+              {['Site location', 'A site photo or sketch', 'A description of the application', 'For an upgrade, the installed equipment details', 'Pumps: flow and lift', 'Heating: when the largest hot-water draw occurs', 'Solar power: loads and hours of use'].map(t => <li key={t}><CheckCircle2 size={20} /> {t}</li>)}
             </ul>
           </div>
           <div className="formbox">
