@@ -2,24 +2,23 @@ import { useState } from 'react'
 import { Drill, Gauge, Waves, Cylinder, Filter, Flame, Sun, Droplets, Sprout, Thermometer, Wrench, Ruler, Banknote, Users, Home, Tractor, Hotel, ArrowRight } from 'lucide-react'
 import Cta from './Cta.jsx'
 
-const photos = {
-  water: ['/photos/pumps.jpg', '/photos/borehole.jpg'],
-  pipes: ['/photos/pipes.jpg', '/photos/fittings.jpg'],
-  storage: ['/photos/tanks.jpg', '/photos/ro.jpg'],
-  solar: ['/photos/heater.jpg', '/photos/inverter.jpg'],
-  features: ['/photos/pool.jpg', '/photos/sauna.jpg'],
-  irrigation: ['/photos/sprinkler.jpg'],
+const itemPhoto = {
+  'Water pumps': '/photos/pumps.jpg',
+  'Borehole systems': '/photos/borehole.jpg',
+  'Pressure & drainage pipes': '/photos/pipes.jpg',
+  'Fittings & accessories': '/photos/fittings.jpg',
+  'Water storage & towers': '/photos/tanks.jpg',
+  'Water treatment': '/photos/ro.jpg',
+  'Solar water heating & heat pumps': '/photos/heater.jpg',
+  'Solar power & backup': '/photos/inverter.jpg',
+  'Swimming pools & fountains': '/photos/pool.jpg',
+  'Steam rooms & saunas': '/photos/sauna.jpg',
 }
 
-function Pics({ list, alt, Big }) {
+function Pic({ src, Icon, alt, className }) {
   const [bad, setBad] = useState(false)
-  if (bad) return <div className="panel"><Big size={110} strokeWidth={1.2} /></div>
-  return (
-    <div className="pics">
-      <img src={list[0]} alt={alt} loading="lazy" onError={() => setBad(true)} />
-      {list[1] && <img className="inset" src={list[1]} alt="" loading="lazy" />}
-    </div>
-  )
+  if (bad) return <div className={`${className} pfall`}><Icon size={64} strokeWidth={1.2} /></div>
+  return <img className={className} src={src} alt={alt} loading="lazy" onError={() => setBad(true)} />
 }
 
 const groups = [
@@ -96,33 +95,33 @@ export default function Services() {
       </div>
       {groups.map((g, i) => (
         <section key={g.id} id={g.id} className={`grp ${i % 2 ? 'alt' : ''}`}>
-          <div className="wrap gsplit">
-            <div className="gmedia">
-              <Pics list={photos[g.id]} alt={g.title} Big={g.big} />
-              <span className="gnum">{g.n}</span>
-            </div>
-            <div>
-              <h2>{g.title}</h2>
-              <p className="gintro">{g.intro}</p>
-              <ul className="gitems">
+          <div className="wrap">
+            <span className="gnum2">{g.n}</span>
+            <h2>{g.title}</h2>
+            <p className="gintro">{g.intro}</p>
+            {g.id === 'irrigation' ? (
+              <div className="irr">
+                <Pic className="irrimg" src="/photos/sprinkler.jpg" Icon={g.big} alt={g.title} />
+                <ul className="gitems">
+                  {g.items.map(([I, t, d]) => (
+                    <li key={t}><span className="ic sm"><I size={22} /></span><div><h3>{t}</h3><p>{d}</p></div></li>
+                  ))}
+                </ul>
+              </div>
+            ) : (
+              <div className="pcards">
                 {g.items.map(([I, t, d]) => (
-                  <li key={t}><span className="ic sm"><I size={22} /></span><div><h3>{t}</h3><p>{d}</p></div></li>
+                  <article className="pcard" key={t}>
+                    <Pic className="pimg" src={itemPhoto[t]} Icon={I} alt={t} />
+                    <div className="pbody"><h3>{t}</h3><p>{d}</p></div>
+                  </article>
                 ))}
-              </ul>
-              <div className="sel"><b>{g.sel[0]}</b>{g.sel[1]}</div>
-            </div>
+              </div>
+            )}
+            <div className="sel"><b>{g.sel[0]}</b>{g.sel[1]}</div>
           </div>
         </section>
       ))}
-      <section className="wrap">
-        <p className="eyebrow">Our approach</p>
-        <h2>What guides the choice</h2>
-        <div className="cards">
-          {guide.map(([I, t, d]) => (
-            <div className="card pad" key={t}><span className="ic"><I size={26} /></span><h3>{t}</h3><p>{d}</p></div>
-          ))}
-        </div>
-      </section>
       <section className="wrap">
         <p className="eyebrow">Contacts &amp; enquiries</p>
         <h2>Tell us what you want the system to do</h2>
