@@ -1,5 +1,26 @@
+import { useState } from 'react'
 import { Drill, Gauge, Waves, Cylinder, Filter, Flame, Sun, Droplets, Sprout, Thermometer, Wrench, Ruler, Banknote, Users, Home, Tractor, Hotel, ArrowRight } from 'lucide-react'
 import Cta from './Cta.jsx'
+
+const photos = {
+  water: ['/photos/pumps.jpg', '/photos/borehole.jpg'],
+  pipes: ['/photos/pipes.jpg', '/photos/fittings.jpg'],
+  storage: ['/photos/tanks.jpg', '/photos/ro.jpg'],
+  solar: ['/photos/heater.jpg', '/photos/inverter.jpg'],
+  features: ['/photos/pool.jpg', '/photos/sauna.jpg'],
+  irrigation: ['/photos/sprinkler.jpg'],
+}
+
+function Pics({ list, alt, Big }) {
+  const [bad, setBad] = useState(false)
+  if (bad) return <div className="panel"><Big size={110} strokeWidth={1.2} /></div>
+  return (
+    <div className="pics">
+      <img src={list[0]} alt={alt} loading="lazy" onError={() => setBad(true)} />
+      {list[1] && <img className="inset" src={list[1]} alt="" loading="lazy" />}
+    </div>
+  )
+}
 
 const groups = [
   { id: 'water', n: '01', title: 'Water supply', big: Drill,
@@ -77,7 +98,7 @@ export default function Services() {
         <section key={g.id} id={g.id} className={`grp ${i % 2 ? 'alt' : ''}`}>
           <div className="wrap gsplit">
             <div className="gmedia">
-              {g.img ? <img src={g.img} alt={g.title} loading="lazy" /> : <div className="panel"><g.big size={110} strokeWidth={1.2} /></div>}
+              <Pics list={photos[g.id]} alt={g.title} Big={g.big} />
               <span className="gnum">{g.n}</span>
             </div>
             <div>

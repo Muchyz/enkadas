@@ -256,3 +256,7 @@ footer strong { color: #fff; font-size: 1.2rem; }
 .wbody { position: relative; padding: 38px 24px 24px; }
 .wic { position: absolute; top: -28px; left: 24px; width: 56px; height: 56px; border: 4px solid #fff; border-radius: 50%; }
 .wbody p { margin-bottom: 8px; }
+.gmedia { margin-bottom: 28px; }
+.pics { position: relative; }
+.gmedia .inset { position: absolute; right: 14px; bottom: -26px; width: 46%; height: 140px; border: 5px solid #fff; border-radius: 20px; box-shadow: 0 16px 36px #0a254044; }
+@media (min-width: 860px) { .gmedia .inset { height: 190px; } }

@@ -1,15 +1,15 @@
 import { useState } from 'react'
 import { Drill, Waves, Cylinder, Sun, Thermometer, Sprout, ArrowRight } from 'lucide-react'
 
-const pool = 'https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=900&q=75'
+const pool = '/photos/pool.jpg'
 
 const items = [
-  [Drill, 'Water supply', 'Pumps and borehole systems matched to the water available and the height it must travel.', '/irrigation.jpg'],
-  [Waves, 'Pipework and connections', 'HDPE pressure pipe, drainage pipe and fittings chosen for the duty.', '/wwd/pipes.jpg'],
-  [Cylinder, 'Storage and treatment', 'Tanks, water towers, filters and reverse osmosis for the water you use.', '/wwd/tanks.jpg'],
-  [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '/hotwater.jpg'],
+  [Drill, 'Water supply', 'Pumps and borehole systems matched to the water available and the height it must travel.', '/photos/borehole.jpg'],
+  [Waves, 'Pipework and connections', 'HDPE pressure pipe, drainage pipe and fittings chosen for the duty.', '/photos/pipes.jpg'],
+  [Cylinder, 'Storage and treatment', 'Tanks, water towers, filters and reverse osmosis for the water you use.', '/photos/tanks.jpg'],
+  [Sun, 'Hot water and solar power', 'Solar heaters, heat pumps, panels, inverters and batteries.', '/photos/heater.jpg'],
   [Thermometer, 'Fountains, steam and sauna', 'Pools, fountains, steam rooms and saunas, with access left for servicing.', pool],
-  [Sprout, 'Irrigation', 'Pop-up sprinklers, overhead sprinklers and drip lines for lawns and farms.', '/wwd/irrigation.jpg'],
+  [Sprout, 'Irrigation', 'Pop-up sprinklers, overhead sprinklers and drip lines for lawns and farms.', '/photos/sprinkler.jpg'],
 ]
 
 function Photo({ src, I }) {
