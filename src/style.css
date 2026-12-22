@@ -283,3 +283,34 @@ footer strong { color: #fff; font-size: 1.2rem; }
   .hxin { height: auto; padding-top: 6px; }
   .hxmid { padding: 14px 0 6px; }
 }
+@media (max-width: 859px) {
+  .hxbg { aspect-ratio: 16 / 8; }
+  .hxbadge { display: none; }
+  .hxmid { gap: 10px; padding: 12px 0 4px; }
+  .hx h1 { font-size: clamp(2rem, 9vw, 2.6rem); margin: 0; }
+  .hxp { font-size: .98rem; }
+  .hxeye { font-size: .7rem; }
+}
+@media (min-width: 860px) {
+  .wrap, .bar, .hxin, .h2in { max-width: 1160px; }
+  .bar { padding: 14px 32px; }
+  .wrap { padding: 88px 32px; }
+  nav a { margin-left: 34px; font-size: 1.02rem; }
+  .hx { height: min(calc(100svh - 72px), 740px); min-height: 600px; }
+  .hxbg img { object-position: center 40%; }
+  .hxshade { background: linear-gradient(95deg, #0a2540f2 0%, #0a2540b3 45%, #0a254033 100%); }
+  .hxin { padding: 24px 32px 32px; }
+  .hx h1 { max-width: 15ch; font-size: clamp(3.4rem, 5vw, 5.2rem); }
+  .hxp { font-size: 1.2rem; }
+  .hxbtns { max-width: 480px; }
+  .hxstats { max-width: 560px; }
+  .jump { justify-content: center; flex-wrap: wrap; overflow: visible; }
+  .pimg, .irrimg { aspect-ratio: 16 / 9; }
+  .foot .wrap { display: grid; grid-template-columns: 1fr 1.5fr; gap: 20px 64px; align-items: start; padding-bottom: 84px; }
+  .foot .fbrand { margin-bottom: 0; }
+  .foot .fbtns, .foot .fcopy { grid-column: 1 / -1; }
+}
+@media (min-width: 1280px) {
+  .hx h1 { font-size: 5.4rem; }
+  .wwd { gap: 28px; }
+}
